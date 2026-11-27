@@ -4,6 +4,11 @@
 Writes the entry text to entry.txt under MAKEFUN_OUTPUT_DIR (default /output).
 Gate: UTF-8 text of 1 to 24 characters, single line, not only whitespace.
 No trailing newline is written.
+
+Why this line fits the brief: the contest asks for the one word your ex
+would send. "Who-dis?" is that reply — eight characters that say
+everything: they deleted your number, you are a stranger now, and the
+conversation is over before it starts. One hyphenated word, maximum sting.
 """
 
 import os
